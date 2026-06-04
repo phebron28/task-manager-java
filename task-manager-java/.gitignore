@@ -1,0 +1,19 @@
+# Compiled output
+target/
+*.class
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Tasks data file (personal data, not code)
+tasks.txt
+
+# OS files
+.DS_Store
+Thumbs.db
